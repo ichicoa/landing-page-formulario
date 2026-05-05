@@ -1,0 +1,13 @@
+:root {
+    --bg-color: #481182;
+    --card-bg: #ffffff;
+    --primary: #9b59b6;
+    --primary-dark: #8e44ad;
+    --primary-light: #6d28d9;
+    --text-color: #4b5563;
+    --border-color: #e5e7eb;
+    --error-color: #e74c3c;
+    --shadow: 0 10px 30px rgba(155, 89, 182, 0.1);
+    --radius: 10px;
+    --radius-lg: 20px;
+}
